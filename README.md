@@ -18,7 +18,7 @@
 
 ## 版本与使用说明
 
-[历史版本记录](./CHANGELOG.md) · [使用与服务说明](https://www.wxsueq.cn/agreement.html)
+[历史版本记录](./CHANGELOG.md) · [用户协议](./AGREEMENT.md) · [官网版本记录](https://www.wxsueq.cn/changelog.html)
 
 ## 快速部署
 
