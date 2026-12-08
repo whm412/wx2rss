@@ -16,6 +16,10 @@
 - 数据备份与还原，方便迁移设备；
 - Telegram、Server酱、Webhook、Bark、钉钉机器人告警。
 
+## 版本与使用说明
+
+[历史版本记录](./CHANGELOG.md) · [使用与服务说明](https://www.wxsueq.cn/agreement.html)
+
 ## 快速部署
 
 中国大陆网络推荐阿里云镜像：
