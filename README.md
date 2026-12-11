@@ -1,6 +1,8 @@
-# wx2rss
+# 简阅拾光 wx2rss
 
 把微信公众号文章整理为 RSS 2.0、JSON Feed 和 OPML，在自己的电脑、NAS 或服务器上运行。
+
+[图文使用手册](docs/USER-GUIDE.md) · [免费 RSS 订阅源](https://www.wxsueq.cn/#free-feeds) · [Docker 自建](#快速部署)
 
 > 这是 wx2rss 的公开介绍与用户反馈仓库。运行程序通过 Docker 镜像发布，本仓库不包含用户数据库、登录凭据、激活材料或服务端私密代码。
 
@@ -34,7 +36,7 @@ docker run --pull=always -d --name wx2rss -p 127.0.0.1:8000:8000 --restart unles
 docker run --pull=always -d --name wx2rss -p 127.0.0.1:8000:8000 --restart unless-stopped -v "$PWD/data:/app/data" whm412/wx2rss:latest
 ```
 
-启动后访问 `http://localhost:8000`。首次使用前请先完成微信与微信读书关联授权，再在 wx2rss 中扫码。
+启动后访问 `http://localhost:8000`。首次使用前请先完成微信与微信读书关联授权，再在 wx2rss 中扫码。需要独立后台口令时，可设置可选的 `ADMIN_UI_TOKEN`；设置后用户名固定为 `admin`。不要把 8000 端口直接暴露到公网，远程访问应使用 HTTPS 并采取访问控制。
 
 ## 从旧版本升级
 
