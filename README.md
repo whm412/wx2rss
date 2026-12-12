@@ -25,6 +25,8 @@
 
 ## 快速部署
 
+[免费微信公众号 RSS 目录](https://www.wxsueq.cn/free-feeds.html) · [从 Docker 启动到验证 RSS](https://www.wxsueq.cn/docker-guide.html)
+
 中国大陆网络推荐阿里云镜像：
 
 ```bash
